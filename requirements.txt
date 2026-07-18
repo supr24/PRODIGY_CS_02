@@ -1,0 +1,6 @@
+# Image processing library for loading, converting, and saving various file formats
+Pillow>=10.0.0
+
+# Multidimensional array processing engine utilized for vectorized pixel operations
+numpy>=1.24.0
+flask>=3.0.0
